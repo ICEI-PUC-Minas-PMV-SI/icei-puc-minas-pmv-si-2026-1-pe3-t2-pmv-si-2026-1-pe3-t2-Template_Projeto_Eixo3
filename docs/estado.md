@@ -1,10 +1,43 @@
 # 2. ESTADO DA ARTE
-O estado da arte é um mapeamento de toda a produção acadêmica sobre um assunto específico, aqui especificamente sobre o tema escolhido para o seu trabalho. A ideia consiste em reunir as conclusões que outras pesquisas científicas chegaram sobre um determinado assunto. Neste momento você deverá buscar respostas para as seguintes perguntas:
 
-1.	Quais pesquisas estão sendo desenvolvidas sobre esse tema?
-2.	Quem está pesquisando e onde?
-3.	O que as atuais pesquisas científicas concluíram sobre o tema? 
-4.	Quais as divergências dos pesquisadores sobre o assunto? 
-5.	Quais aspectos carecem de maior abordagem?
+## 1. Quais pesquisas estão sendo desenvolvidas sobre esse tema?
 
-É importante referenciar estas pesquisas, fazendo as devidas citações de acordo com as normas da ABNT e colocando as referências completas ao final do trabalho.
+O interesse acadêmico e tecnológico em torno das finanças pessoais digitais tem crescido de forma expressiva nos últimos anos. Pesquisadores e instituições vêm investigando como a alfabetização financeira, o comportamento financeiro e a tecnologia digital se relacionam, especialmente em contextos marcados por maior uso de aplicativos, meios de pagamento instantâneos e serviços financeiros digitais (LUSARDI; MITCHELL, 2023; OECD, 2023).
+
+Uma das linhas de pesquisa mais relevantes analisa justamente como ferramentas digitais podem contribuir para o controle das finanças pessoais. Nesse campo, estudos procuram compreender de que maneira o registro de receitas e despesas, a visualização de categorias de gastos e o acompanhamento frequente das movimentações podem favorecer decisões financeiras mais conscientes. Em paralelo, levantamentos recentes de mercado mostram que a tecnologia já é percebida como aliada por grande parte dos brasileiros, embora ainda exista distância entre acesso digital e hábito efetivo de organização financeira (PEREIRA, 2026; LUSARDI; MITCHELL, 2023; OECD, 2023).
+
+Outra frente de pesquisa bastante presente envolve o desenvolvimento de sistemas e aplicativos de controle financeiro. Nesses trabalhos, pesquisadores constroem protótipos voltados à organização de despesas, categorização de movimentações e geração de informações úteis para o planejamento financeiro. Em geral, esses estudos valorizam soluções simples, acessíveis e centradas no usuário, mostrando que o desenvolvimento tecnológico pode ser também uma resposta prática a dificuldades reais de gestão do dinheiro (ANDRADE et al., 2024; ALMEIDA DOS SANTOS; VERONESE; LONGO, 2022; CARVALHO; SANTOS; GREGÓRIO, 2024).
+
+Há ainda pesquisas e análises que aproximam o controle financeiro da educação financeira. A literatura mostra que compreender melhor conceitos financeiros continua sendo essencial para a tomada de decisão, e que a tecnologia pode funcionar como meio de apoio a esse aprendizado, sobretudo quando apresenta informações de forma clara, contínua e integrada ao cotidiano digital dos usuários (LUSARDI; MITCHELL, 2023; OECD, 2023). No contexto brasileiro, também se observa que a expansão de aplicativos, bancos digitais e soluções baseadas em Open Finance vem ampliando as possibilidades de uso da tecnologia para organização financeira e orientação prática no dia a dia (ALVES, 2025; INUP ASSESSORIA CONTÁBIL, 2024; PEREIRA, 2026).
+
+## 2. Quem está pesquisando e onde?
+
+O tema vem sendo pesquisado tanto por instituições internacionais quanto por universidades e centros acadêmicos brasileiros. No campo internacional, destacam-se os estudos de Annamaria Lusardi e Olivia S. Mitchell, vinculados ao National Bureau of Economic Research (NBER), além dos relatórios produzidos pela OECD, que investigam alfabetização financeira, comportamento financeiro, inclusão financeira e letramento financeiro digital em diversos países (LUSARDI; MITCHELL, 2023; OECD, 2023).
+
+No Brasil, o assunto também aparece com força em pesquisas aplicadas ao desenvolvimento de soluções digitais. Um exemplo é o trabalho de Andrade et al. (2024), publicado na Revista de Gestão e Secretariado, que apresenta o desenvolvimento de um aplicativo móvel voltado ao controle financeiro de estudantes universitários. Outro exemplo é o estudo de Almeida dos Santos, Veronese e Longo (2022), desenvolvido no contexto da Universidade Estadual do Centro-Oeste do Paraná e da Universidade Estadual de Maringá, que investiga os determinantes da gestão das finanças pessoais de estudantes e propõe a estruturação lógica de um aplicativo financeiro e pedagógico para celular. Também se destaca o trabalho de Carvalho, Santos e Gregório (2024), vinculado à Faculdade de Tecnologia Prof. José Camargo, em Jales, que apresenta o sistema SaveU Money como proposta de gerenciamento financeiro pessoal com foco em simplicidade e interface amigável (ANDRADE et al., 2024; ALMEIDA DOS SANTOS; VERONESE; LONGO, 2022; CARVALHO; SANTOS; GREGÓRIO, 2024).
+
+## 3. O que as atuais pesquisas científicas concluíram sobre o tema?
+
+De modo geral, as pesquisas mais recentes mostram que lidar bem com o dinheiro continua sendo um desafio concreto para grande parte da população. A literatura internacional indica que a alfabetização financeira influencia diretamente a qualidade das decisões financeiras e o bem-estar econômico, reforçando que conhecimento, comportamento e atitude financeira seguem sendo elementos centrais para uma vida financeira mais equilibrada (LUSARDI; MITCHELL, 2023; OECD, 2023).
+
+No caso das soluções digitais, os estudos apontam que ferramentas de controle financeiro podem contribuir de forma positiva quando ajudam o usuário a registrar despesas, visualizar padrões de consumo e acompanhar a própria situação financeira com mais clareza. Em pesquisas aplicadas ao público universitário, por exemplo, os resultados sugerem que aplicativos financeiros podem favorecer maior autonomia, melhor organização das despesas e apoio ao planejamento, especialmente quando possuem interface simples e estrutura de uso intuitiva (ANDRADE et al., 2024; ALMEIDA DOS SANTOS; VERONESE; LONGO, 2022; CARVALHO; SANTOS; GREGÓRIO, 2024).
+
+Além disso, evidências recentes do contexto brasileiro sugerem que a tecnologia já é reconhecida como aliada no relacionamento com o dinheiro, mas ainda enfrenta o desafio de se converter em hábito consistente de acompanhamento financeiro. Isso reforça a ideia de que acesso digital, por si só, não resolve o problema: é necessário que as ferramentas sejam úteis, compreensíveis e integradas à rotina das pessoas (PEREIRA, 2026; OECD, 2023).
+
+## 4. Quais as divergências dos pesquisadores sobre o assunto?
+
+As divergências entre pesquisadores e analistas do tema não estão tanto na relevância da tecnologia, mas principalmente na forma como ela deve ser utilizada. Uma parte dos estudos e análises valoriza soluções mais completas, com integração entre contas, maior automação e oferta ampliada de serviços financeiros digitais. Outra parte enfatiza que o excesso de funcionalidades pode dificultar a experiência do usuário, principalmente para quem ainda não possui hábito de controle financeiro ou possui menor familiaridade com conceitos financeiros (INUP ASSESSORIA CONTÁBIL, 2024; ALVES, 2025).
+
+No campo acadêmico, trabalhos voltados ao desenvolvimento de aplicativos para estudantes universitários reforçam a importância da simplicidade, do formato de fácil uso e da interface amigável. Esses estudos sugerem que, em muitos casos, a efetividade de uma ferramenta depende menos da quantidade de recursos disponíveis e mais da capacidade de tornar o controle financeiro compreensível e praticável no cotidiano (ANDRADE et al., 2024; ALMEIDA DOS SANTOS; VERONESE; LONGO, 2022; CARVALHO; SANTOS; GREGÓRIO, 2024).
+
+Também há diferenças de ênfase quanto ao papel educativo dessas ferramentas. Algumas abordagens enxergam os aplicativos como instrumentos que podem estimular hábitos mais saudáveis de organização financeira. Outras defendem que a tecnologia deve atuar como apoio, e não como substituta da educação financeira, já que decisões conscientes continuam dependendo de conhecimento, interpretação e julgamento por parte do usuário (LUSARDI; MITCHELL, 2023; OECD, 2023).
+
+## 5. Quais aspectos carecem de maior abordagem?
+
+Apesar dos avanços observados, ainda há lacunas importantes no desenvolvimento de soluções de gestão financeira pessoal. Um dos principais pontos diz respeito à necessidade de sistemas mais simples, intuitivos e adequados à realidade de usuários que não possuem formação financeira nem familiaridade com ferramentas complexas. Nesse sentido, pesquisas aplicadas mostram que acessibilidade, clareza visual e facilidade de uso são fatores decisivos para a adoção e permanência do usuário em aplicações desse tipo (ANDRADE et al., 2024; ALMEIDA DOS SANTOS; VERONESE; LONGO, 2022; CARVALHO; SANTOS; GREGÓRIO, 2024).
+
+Outro aspecto que ainda demanda maior atenção é a integração entre controle financeiro e educação financeira. As evidências indicam que não basta disponibilizar tecnologia: é necessário que ela contribua para o entendimento das informações, para a formação de hábitos e para a tomada de decisões mais conscientes. Além disso, o próprio cenário de transformação digital dos serviços financeiros exige atenção a fatores como confiança, clareza das informações e adaptação das soluções às necessidades reais dos usuários (LUSARDI; MITCHELL, 2023; OECD, 2023; PEREIRA, 2026; INUP ASSESSORIA CONTÁBIL, 2024).
+
+# Referências
+
+[Referências](/docs/referencias.md)
