@@ -1,0 +1,183 @@
+/* Variáveis */
+:root {
+    --bg-main: #161722;
+    --bg-header: #1C222D;
+    --green: #41A74B;
+    --green-text: #8BF695;
+    --blue: #184391;
+    --white: #DBE8FF;
+    --muted: rgba(169, 200, 255, 0.5);
+    --blue-text: #A9C8FF;
+    --bg-secondary: #1C222D;
+    --bg-input: #374152;
+    --font: 'Nunito', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font);
+    background: var(--bg-main);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+.divider-line {
+    height: 3px;
+    background: linear-gradient(90deg, var(--blue) 0%, var(--green) 100%);
+}
+
+/* ---- Navbar ---- */
+.navbar-wrapper {
+    background: var(--bg-header);
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+.navbar {
+    padding: 0;
+    background: transparent;
+    z-index: 99;
+}
+
+.nav-container {
+    padding: 0 40px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo {
+    height: 64px;
+    width: auto;
+}
+
+.nav-links {
+    gap: 40px;
+    margin-left: 60px !important;
+}
+
+.nav-links .nav-link {
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--muted);
+    padding: 0;
+    transition: color 0.2s;
+}
+
+.nav-links .nav-link.active,
+.nav-links .nav-link:hover {
+    color: var(--blue-text);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.btn-start {
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--blue-text);
+    text-decoration: none;
+}
+
+.btn-start:hover {
+    color: #fff;
+}
+
+.btn-demo {
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--green-text);
+    text-decoration: none;
+    padding: 9px 20px;
+    border: 1.5px solid var(--green);
+    border-radius: 15px;
+    transition: background 0.2s;
+}
+
+.btn-demo:hover {
+    background: rgba(65, 167, 75, 0.15);
+    color: #fff;
+}
+
+/* Toggler mobile */
+.navbar-toggler {
+    border: 1.5px solid rgba(65, 167, 75, 0.4);
+    border-radius: 8px;
+    padding: 6px 10px;
+    background: transparent;
+}
+
+.toggler-icon {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--white);
+    position: relative;
+}
+
+.toggler-icon::before,
+.toggler-icon::after {
+    content: '';
+    position: absolute;
+    width: 22px;
+    height: 2px;
+    background: var(--white);
+    left: 0;
+}
+
+.toggler-icon::before {
+    top: -7px;
+}
+
+.toggler-icon::after {
+    top: 7px;
+}
+
+/* Responsivo navbar */
+@media (max-width: 991px) {
+    .nav-container {
+        padding: 0 24px;
+        height: 80px;
+    }
+
+    .nav-logo {
+        height: 64px;
+    }
+
+    .nav-links {
+        margin-left: 0 !important;
+        padding: 16px 0;
+        gap: 4px;
+    }
+
+    .nav-actions {
+        padding: 16px 0 24px;
+        gap: 16px;
+    }
+}
+
+/* Estilo input */
+
+.form-control {
+    background-color: var(--bg-input);
+    border: none;
+    border-radius: 10px;
+    padding-block: .75em;
+}
+
+.form-control:focus {
+    border: 2px solid transparent;
+    background-color: var(--muted);
+}
