@@ -1,4 +1,4 @@
-# Título do Projeto
+# Controle Certo
 
 `CURSO: Sistemas de Informação`
 
@@ -6,30 +6,32 @@
 
 `SEMESTRE: 3º`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O projeto Controle Certo consiste no desenvolvimento de um sistema web voltado para o auxílio no controle e na organização das movimentações financeiras de empresas. A aplicação tem como objetivo oferecer um ambiente digital onde seja possível registrar, acompanhar e visualizar receitas e despesas de forma estruturada, contribuindo para uma gestão financeira mais clara e organizada. Por meio do sistema, os usuários poderão centralizar informações financeiras que muitas vezes são registradas de forma dispersa, como em planilhas ou anotações manuais.
+
+A proposta busca facilitar o acompanhamento do fluxo financeiro empresarial, permitindo uma melhor visualização das movimentações registradas e apoiando a organização das informações relacionadas à gestão financeira. O sistema é direcionado principalmente a proprietários de pequenas e médias empresas e profissionais responsáveis pelo controle financeiro, oferecendo uma interface simples e acessível que possibilite o uso eficiente da ferramenta mesmo por usuários com conhecimentos básicos em tecnologia.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+* Hudson Gomes Machado
+* Iago Maldonado Aguiar Oliveira
+* Igor Malfacini Dutra
+* Josias Nicácio de Oliveira
+* Luiz Felipe Alves Costa
+* Luiz Henrique Baptista Procópio Valle
 
 ## Orientador
 
-* Nome completo do professor 
+* Joana Gabriela Ribeiro de Souza
 
 # Planejamento
 
 | Etapa         | Atividades |
 |  :----:   | ----------- |
-| ETAPA 1         |[Introdução](docs/introducao.md) <br> [Estado da Arte](docs/estado.md) <br> [Referências](docs/referencias.md) |
-| ETAPA 2         |[Especificação de Requisitos de Software](docs/especificacao.md) |
-| ETAPA 3         |[Design de Interação](docs/design.md) |
-| ETAPA 4        |[Testes de Software](docs/testes.md) |
-| ETAPA 5         | [Apresentação](docs/apresentacao.md) |
+| ETAPA 1         |[Introdução](docs/1.introducao.md) <br> [Estado da Arte](docs/2.estado.md) <br> [Referências](docs/referencias.md) |
+| ETAPA 2         |[Especificação de Requisitos de Software](docs/3.especificacao.md) |
+| ETAPA 3         |[Design de Interação](docs/4.design.md) |
+| ETAPA 4        |[Testes de Software](docs/5.testes.md) |
+| ETAPA 5         | [Apresentação](docs/6.apresentacao.md) |
 
 
 # Código
